@@ -1,6 +1,6 @@
 # jPromise
 
-jPromis is an academic exercise / tools inspired by [javascript's Promise](http://promisejs.org) to mimic its functionalities for [Java](http://java.com). It allows 
+jPromis is an academic exercise / tools inspired by [javascript's Promise](http://promisejs.org) to mimic its functionalities for [Java](http://java.com). JDK8 has something similar called [CompletableFuture](https://docs.oracle.com/javase/8/docs/api/index.html?java/util/concurrent/CompletableFuture.html). It allows 
 * chaining relieving from callback nightmares.
 * shortcut static methods to resolve / reject 
 * shortcut static methods to compose all callbacks sequentially
