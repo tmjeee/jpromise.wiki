@@ -137,7 +137,7 @@ new Promise(resolution->{
 // case 4
 .thenCatch(error->{         // trigger execution  
   error.printStackTrace();
-}
+})
 // case 5
 .thenTransform(             // trigger execution
   result->result+" four"
@@ -163,7 +163,7 @@ new Promise(resolution->{
   //    resolution.resolve(...) 
   // or
   //    resolution.reject(...)
-}.done( 
+}).done( 
   result->{
     // when done, deal with result
   }, 
@@ -181,7 +181,7 @@ new Promise(resolution->{
   //    resolution.resolve(...) 
   // or
   //    resolution.reject(...)
-}.done( 
+}).doneResolve( 
   result->{
     // when done, deal with result
   }
@@ -197,7 +197,7 @@ new Promise(resolution->{
   //    resolution.resolve(...) 
   // or
   //    resolution.reject(...)
-}.doneResolve( 
+}).doneReject( 
   error->{
     // or handle the error
   }
@@ -205,4 +205,20 @@ new Promise(resolution->{
 ```
 ```doneReject(...)``` is the convenient derivative of ```done(...)``` that ignores the result and only handle the error.
 
+
+## Promise.thenPromise (TODO)
+```java
+new Promise(resolution->{
+   ...
+}).thenPromise(prevResult, resolution->{
+   ...
+}).done(
+   result->{
+      ...
+   }, 
+   error->{
+      ...
+   }
+);
+```
 
